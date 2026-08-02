@@ -1,0 +1,13 @@
+{
+  "name": "sp-api-sandbox",
+  "version": "1.0.0",
+  "description": "Amazon SP-API sandbox authentication and testing for Scalecore Technologies",
+  "type": "module",
+  "main": "src/testGetOrders.js",
+  "scripts": {
+    "test:orders": "node src/testGetOrders.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
